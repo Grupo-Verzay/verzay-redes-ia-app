@@ -1,85 +1,44 @@
 {
   "hooks": {
     "SessionStart": [
-      {
-        "hooks": [
-          {
-            "type": "command",
-            "command": "\"$CLAUDE_PROJECT_DIR\"/.claude/hooks/avisar-oficina.sh",
-            "async": true
-          }
-        ]
-      }
+      {"hooks": [
+        {"type": "command", "command": "\"$CLAUDE_PROJECT_DIR\"/.claude/hooks/avisar-oficina.sh", "async": true},
+        {"type": "command", "command": "\"$CLAUDE_PROJECT_DIR\"/scripts/relevo/leer-relevo.sh"},
+        {"type": "command", "command": "\"$CLAUDE_PROJECT_DIR\"/scripts/relevo/anotar-estado.sh activo"}
+      ]}
     ],
     "UserPromptSubmit": [
-      {
-        "hooks": [
-          {
-            "type": "command",
-            "command": "\"$CLAUDE_PROJECT_DIR\"/.claude/hooks/avisar-oficina.sh",
-            "async": true
-          }
-        ]
-      }
+      {"hooks": [
+        {"type": "command", "command": "\"$CLAUDE_PROJECT_DIR\"/.claude/hooks/avisar-oficina.sh", "async": true}
+      ]}
     ],
     "SubagentStart": [
-      {
-        "hooks": [
-          {
-            "type": "command",
-            "command": "\"$CLAUDE_PROJECT_DIR\"/.claude/hooks/avisar-oficina.sh",
-            "async": true
-          }
-        ]
-      }
+      {"hooks": [
+        {"type": "command", "command": "\"$CLAUDE_PROJECT_DIR\"/.claude/hooks/avisar-oficina.sh", "async": true}
+      ]}
     ],
     "SubagentStop": [
-      {
-        "hooks": [
-          {
-            "type": "command",
-            "command": "\"$CLAUDE_PROJECT_DIR\"/.claude/hooks/avisar-oficina.sh",
-            "async": true
-          }
-        ]
-      }
+      {"hooks": [
+        {"type": "command", "command": "\"$CLAUDE_PROJECT_DIR\"/.claude/hooks/avisar-oficina.sh", "async": true}
+      ]}
     ],
     "Stop": [
-      {
-        "hooks": [
-          {
-            "type": "command",
-            "command": "\"$CLAUDE_PROJECT_DIR\"/.claude/hooks/avisar-oficina.sh",
-            "async": true
-          }
-        ]
-      }
+      {"hooks": [
+        {"type": "command", "command": "\"$CLAUDE_PROJECT_DIR\"/.claude/hooks/avisar-oficina.sh", "async": true},
+        {"type": "command", "command": "\"$CLAUDE_PROJECT_DIR\"/scripts/relevo/anotar-estado.sh esperando"}
+      ]}
     ],
     "PreToolUse": [
-      {
-        "matcher": "*",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "\"$CLAUDE_PROJECT_DIR\"/.claude/hooks/avisar-oficina.sh",
-            "async": true
-          }
-        ]
-      }
+      {"matcher": "*", "hooks": [
+        {"type": "command", "command": "\"$CLAUDE_PROJECT_DIR\"/.claude/hooks/avisar-oficina.sh", "async": true}
+      ]}
+    ],
+    "SessionEnd": [
+      {"hooks": [
+        {"type": "command", "command": "\"$CLAUDE_PROJECT_DIR\"/scripts/relevo/anotar-estado.sh libre"}
+      ]}
     ]
   },
-  "permissions": {
-    "defaultMode": "bypassPermissions",
-    "allow": [
-      "Bash",
-      "Edit",
-      "Write",
-      "WebFetch",
-      "WebSearch",
-      "mcp__github",
-      "mcp__claude-code-remote",
-      "mcp__App_Agente_IA"
-    ]
-  },
+  "permissions": {"defaultMode": "bypassPermissions", "allow": ["Bash", "Edit", "Write", "WebFetch", "WebSearch", "mcp__github", "mcp__claude-code-remote", "mcp__App_Agente_IA"]},
   "skipDangerousModePermissionPrompt": true
 }
