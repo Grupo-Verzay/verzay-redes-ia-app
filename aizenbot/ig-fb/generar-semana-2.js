@@ -4,7 +4,7 @@ const path = require('path');
 const { C, base, marca, OUT, FR } = require('./base.js');
 
 // ── Lunes 11-01: carrusel «¿Tu agente suena a robot?» ─────────────────────
-const burbuja = (txt, bien) => `<div style="background:${bien ? C.lima : C.bg2};color:${bien ? C.bg : C.gris};font-size:38px;line-height:1.3;padding:28px 34px;border-radius:34px 34px 34px 8px;${bien ? 'font-weight:600' : 'text-decoration:line-through;text-decoration-color:' + C.coral + ';text-decoration-thickness:4px'}">${txt}</div>`;
+const burbuja = (txt, bien) => `<div style="background:${bien ? C.lima : C.bg2};color:${bien ? C.tinta : C.gris};font-size:38px;line-height:1.3;padding:28px 34px;border-radius:34px 34px 34px 8px;${bien ? 'font-weight:600' : 'text-decoration:line-through;text-decoration-color:' + C.coral + ';text-decoration-thickness:4px'}">${txt}</div>`;
 const ajustes = [
   ['El saludo', 'Estimado cliente, gracias por comunicarse con nosotros. ¿En qué podemos ayudarle?', '¡Hola! 👋 Soy Sofi, de Café La Esquina. ¿Qué se te antoja hoy?', 'Dile cómo saludas tú: nombre, tu negocio y una pregunta corta.'],
   ['Tú o usted', 'Usted puede consultar nuestro catálogo cuando usted lo desee.', 'Te paso el catálogo y me dices cuál te gusta 🙌', 'Elige una forma de trato y pídele que la use siempre.'],
@@ -42,7 +42,7 @@ const msgs = [
 ];
 const chat = (n) => msgs.slice(0, n).map(([q, t]) => q === 'c'
   ? `<div style="align-self:flex-start;max-width:82%;background:${C.crema};color:${C.bg};font-size:46px;line-height:1.3;padding:30px 36px;border-radius:40px 40px 40px 8px">${t}</div>`
-  : `<div style="align-self:flex-end;max-width:82%;background:${C.lima};color:${C.bg};font-size:46px;line-height:1.3;padding:30px 36px;border-radius:40px 40px 8px 40px;font-weight:600">${t}<div class="mono" style="font-size:22px;margin-top:12px;opacity:.6">agente aizenbot</div></div>`).join('');
+  : `<div style="align-self:flex-end;max-width:82%;background:${C.lima};color:${C.tinta};font-size:46px;line-height:1.3;padding:30px 36px;border-radius:40px 40px 8px 40px;font-weight:600">${t}<div class="mono" style="font-size:22px;margin-top:12px;opacity:.6">agente aizenbot</div></div>`).join('');
 const escena = (n) => base(1080, 1920, `
 <div class="mono lima" style="position:absolute;left:72px;top:300px;font-size:34px">6:10 a. m. · Salón de belleza</div>
 <div style="position:absolute;left:60px;right:60px;top:400px;display:flex;flex-direction:column;gap:34px">${chat(n)}</div>
@@ -70,7 +70,7 @@ const caso = base(1080, 1350, `
 <div style="position:absolute;left:72px;right:72px;top:450px;font-size:40px;line-height:1.3;color:${C.gris}">Te escriben con ganas un lunes, nadie les responde hasta el miércoles y ya se enfriaron.</div>
 <div class="mono lima" style="position:absolute;left:72px;top:610px;font-size:26px">CON AIZENBOT, EN EL MISMO CHAT:</div>
 <div style="position:absolute;left:72px;right:72px;top:665px;display:flex;flex-direction:column;gap:18px">
-${pasos.map((p, i) => `<div style="display:flex;gap:28px;align-items:center;background:${C.bg2};border-radius:30px;padding:22px 34px"><span style="flex:none;width:72px;height:72px;border-radius:50%;background:${C.lima};color:${C.bg};font-weight:900;font-size:40px;display:flex;align-items:center;justify-content:center">${i + 1}</span><span style="font-size:38px;line-height:1.25;font-weight:600">${p}</span></div>`).join('')}
+${pasos.map((p, i) => `<div style="display:flex;gap:28px;align-items:center;background:${C.bg2};border-radius:30px;padding:22px 34px"><span style="flex:none;width:72px;height:72px;border-radius:50%;background:${C.lima};color:${C.tinta};font-weight:900;font-size:40px;display:flex;align-items:center;justify-content:center">${i + 1}</span><span style="font-size:38px;line-height:1.25;font-weight:600">${p}</span></div>`).join('')}
 </div>
 <div style="position:absolute;left:72px;right:260px;top:1150px;font-size:40px;font-weight:800;line-height:1.2">Llega a la clase. <span class="lima">Tú solo lo recibes.</span></div>
 ${marca('wa.me/573126536667')}`);

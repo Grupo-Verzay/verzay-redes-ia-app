@@ -4,7 +4,7 @@ Contenido propio (no se republican los videos de YouTube). **Pendiente de aproba
 
 - Ritmo: 3 por semana en IG y FB. Lunes carrusel educativo, miércoles reel corto, viernes imagen con caso práctico.
 - Hora: IG 19:00 y FB 19:30 (Colombia), la misma de los Reels anteriores de Aizenbot. YouTube sigue los miércoles y sábados a las 10:00.
-- Identidad propia, distinta de Verzay: fondo violeta noche `#140E2B`, lima `#D4FF3A`, coral `#FF7A59`, crema `#F6F3EA`; letra Inter Display + JetBrains Mono. Tono de tú, directo y con humor; emojis ⚡💬🕐👉 (no los ✨➡️👇 de Verzay); «Pasa las fotos 👉» en lugar de «Desliza».
+- Paleta aprobada por el Orquestador (28-12): azul del logo `#2C86E6` (principal), aguamarina `#22C3D6` (acento), blanco `#FFFFFF` (texto), fondo azul marino suave `#0F1D38` / `#1A2C52`, azul claro `#7DB9F5` para resaltar texto sobre fondo oscuro; el violeta del logo solo en el propio logo. Logo real de la cuenta Aizen Bot. Letra Inter Display + JetBrains Mono. Tono de tú, directo y con humor; «Pasa las fotos 👉» en lugar de «Desliza».
 - Llamada a la acción (datos de la cuenta Aizen Bot): WhatsApp wa.me/573126536667 · página agente.ia-app.com/r/aizenbot · YouTube youtube.com/@aizen-bot.
 
 ## Calendario
@@ -40,7 +40,7 @@ Pasa las fotos 👉 y cuéntanos: ¿cuál de las 5 te escriben más?
 #Aizenbot #AgenteAizen #WhatsAppConIA #PreguntasFrecuentes #NegocioQueResponde #EmprenderConIA #AtencionSinPausa
 ```
 
-### Miércoles 06-01 · Reel `semana-1/miercoles-reel-1147.mp4` (1080×1920, 14 s, sin música: se le pone un audio de la biblioteca al publicar)
+### Miércoles 06-01 · Reel `semana-1/miercoles-reel-1147.mp4` (1080×1920, 14 s, con la pista original mezclada)
 
 ```
 11:47 p. m. 🍕 Tu local ya apagó las luces, pero tu cliente todavía tiene hambre.
@@ -102,7 +102,7 @@ Pasa las fotos 👉 y guárdalo para cuando configures el tuyo.
 #Aizenbot #AgenteAizen #WhatsAppConIA #AtencionHumana #TonoDeMarca #EmprenderConIA
 ```
 
-### Miércoles 13-01 · Reel `semana-2/miercoles-reel-nota-de-voz.mp4` (1080×1920, 15 s)
+### Miércoles 13-01 · Reel `semana-2/miercoles-reel-nota-de-voz.mp4` (1080×1920, 15 s, con la pista original mezclada)
 
 ```
 🎙️ 6:10 a. m. Una clienta te manda una nota de voz pidiendo cita. Tú sigues dormido.
@@ -151,5 +151,4 @@ Con Aizenbot, en el mismo chat: el agente pregunta su objetivo y su horario, age
 ## Antes de publicar
 
 - La línea de WhatsApp AIZEN_BOT de la cuenta Aizen Bot está **desconectada** (Waha FAILED): la llamada a la acción llevaría a un número que no contesta.
-- Falta el logo de Aizenbot: la red de la sesión no deja bajarlo (yt3.ggpht.com y las CDN de Meta están bloqueadas). Por ahora va la marca en texto.
 - Para publicar por la API, Meta necesita las imágenes y el video en una dirección pública.
