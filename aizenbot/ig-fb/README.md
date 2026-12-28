@@ -14,9 +14,9 @@ Contenido propio (no se republican los videos de YouTube). **Pendiente de aproba
 | Lun 04-01-2027 | Carrusel (7) | Las 5 preguntas que te roban la tarde | Pieza lista |
 | Mié 06-01-2027 | Reel 14 s | 11:47 p. m.: la pizzería cerró, el WhatsApp no | Pieza lista |
 | Vie 08-01-2027 | Imagen | Caso práctico: óptica con 40 chats el sábado | Pieza lista |
-| Lun 11-01-2027 | Carrusel | Que tu agente hable como tú: 4 ajustes de tono (saludo, tú o usted, emojis, frases prohibidas) | Por hacer |
-| Mié 13-01-2027 | Reel | Nota de voz a las 6:10 a. m.: el cliente manda un audio y el agente lo entiende y agenda | Por hacer |
-| Vie 15-01-2027 | Imagen | Caso práctico: gimnasio, clases de prueba agendadas y recordadas sin perseguir a nadie | Por hacer |
+| Lun 11-01-2027 | Carrusel (6) | ¿Tu agente suena a robot? 4 ajustes para que hable como tú | Pieza lista |
+| Mié 13-01-2027 | Reel 15 s | Nota de voz a las 6:10 a. m.: el agente la entiende y agenda | Pieza lista |
+| Vie 15-01-2027 | Imagen | Caso práctico: gimnasio, «quiero una clase de prueba» y luego silencio | Pieza lista |
 
 ## Semana 1
 
@@ -78,6 +78,68 @@ Con Aizenbot: el agente pide nombre y horario, ofrece los cupos libres y deja la
 (Ejemplo ilustrativo)
 
 #Aizenbot #CasoPractico #Opticas #CitasPorWhatsApp #AgendaAutomatica #AgenteAizen
+```
+
+## Semana 2
+
+### Lunes 11-01 · Carrusel `semana-2/lunes-carrusel-1..6.png`
+
+![](semana-2/lunes-carrusel-1.png)
+
+```
+“Estimado cliente, gracias por comunicarse con nosotros.” 🤖 Si tu WhatsApp responde así, tu cliente ya sabe que habla con un bot… y se va.
+
+Un agente de IA no tiene por qué sonar a robot. Con 4 ajustes en Aizenbot habla como tú: saluda con tu nombre, trata de tú o de usted, usa los emojis justos y nunca dice “como modelo de lenguaje”.
+
+Pasa las fotos 👉 y guárdalo para cuando configures el tuyo.
+
+¿Tu negocio trata de tú o de usted? Te leemos.
+
+💬 WhatsApp: wa.me/573126536667
+🌐 agente.ia-app.com/r/aizenbot
+▶️ youtube.com/@aizen-bot
+
+#Aizenbot #AgenteAizen #WhatsAppConIA #AtencionHumana #TonoDeMarca #EmprenderConIA
+```
+
+### Miércoles 13-01 · Reel `semana-2/miercoles-reel-nota-de-voz.mp4` (1080×1920, 15 s)
+
+```
+🎙️ 6:10 a. m. Una clienta te manda una nota de voz pidiendo cita. Tú sigues dormido.
+
+Si nadie la escucha hasta el mediodía, ese cupo del sábado se lo lleva otro salón.
+
+Tu agente Aizenbot entiende la nota de voz, le ofrece los horarios libres, agenda la cita y le escribe la víspera para recordársela.
+
+¿Cuántas notas de voz te llegan antes de abrir? 👀
+
+💬 WhatsApp: wa.me/573126536667
+🌐 agente.ia-app.com/r/aizenbot
+▶️ youtube.com/@aizen-bot
+
+#Aizenbot #NotasDeVoz #CitasPorWhatsApp #SalonDeBelleza #WhatsAppConIA #AgenteAizen
+```
+
+### Viernes 15-01 · Caso práctico `semana-2/viernes-caso-gimnasio.png`
+
+![](semana-2/viernes-caso-gimnasio.png)
+
+```
+Caso práctico 🏋️ “Quiero una clase de prueba.” Y luego… silencio.
+
+El problema: la persona escribe con ganas un lunes, nadie le responde hasta el miércoles y ya se enfrió.
+
+Con Aizenbot, en el mismo chat: el agente pregunta su objetivo y su horario, agenda la clase de prueba en un cupo libre y le escribe la víspera para recordársela. Tú solo la recibes en la puerta.
+
+¿Tienes un gimnasio, un estudio o una academia? Escríbenos y te mostramos cómo quedaría el tuyo.
+
+💬 WhatsApp: wa.me/573126536667
+🌐 agente.ia-app.com/r/aizenbot
+▶️ youtube.com/@aizen-bot
+
+(Ejemplo ilustrativo)
+
+#Aizenbot #CasoPractico #Gimnasios #ClaseDePrueba #CitasPorWhatsApp #AgenteAizen
 ```
 
 ## Antes de publicar
