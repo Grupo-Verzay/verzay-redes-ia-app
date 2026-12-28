@@ -1,0 +1,87 @@
+# Aizenbot · Instagram @aizenbots y Facebook «Aizenbot»
+
+Contenido propio (no se republican los videos de YouTube). **Pendiente de aprobación de Carlos: nada publicado ni programado.**
+
+- Ritmo: 3 por semana en IG y FB. Lunes carrusel educativo, miércoles reel corto, viernes imagen con caso práctico.
+- Hora: IG 19:00 y FB 19:30 (Colombia), la misma de los Reels anteriores de Aizenbot. YouTube sigue los miércoles y sábados a las 10:00.
+- Identidad propia, distinta de Verzay: fondo violeta noche `#140E2B`, lima `#D4FF3A`, coral `#FF7A59`, crema `#F6F3EA`; letra Inter Display + JetBrains Mono. Tono de tú, directo y con humor; emojis ⚡💬🕐👉 (no los ✨➡️👇 de Verzay); «Pasa las fotos 👉» en lugar de «Desliza».
+- Llamada a la acción (datos de la cuenta Aizen Bot): WhatsApp wa.me/573126536667 · página agente.ia-app.com/r/aizenbot · YouTube youtube.com/@aizen-bot.
+
+## Calendario
+
+| Fecha | Tipo | Tema | Estado |
+|---|---|---|---|
+| Lun 04-01-2027 | Carrusel (7) | Las 5 preguntas que te roban la tarde | Pieza lista |
+| Mié 06-01-2027 | Reel 14 s | 11:47 p. m.: la pizzería cerró, el WhatsApp no | Pieza lista |
+| Vie 08-01-2027 | Imagen | Caso práctico: óptica con 40 chats el sábado | Pieza lista |
+| Lun 11-01-2027 | Carrusel | Que tu agente hable como tú: 4 ajustes de tono (saludo, tú o usted, emojis, frases prohibidas) | Por hacer |
+| Mié 13-01-2027 | Reel | Nota de voz a las 6:10 a. m.: el cliente manda un audio y el agente lo entiende y agenda | Por hacer |
+| Vie 15-01-2027 | Imagen | Caso práctico: gimnasio, clases de prueba agendadas y recordadas sin perseguir a nadie | Por hacer |
+
+## Semana 1
+
+### Lunes 04-01 · Carrusel `semana-1/lunes-carrusel-1..7.png`
+
+![](semana-1/lunes-carrusel-1.png)
+
+```
+¿Cuántas veces respondiste hoy “¿cuánto cuesta?” 🙃
+
+Si tienes un negocio, ya sabes cuáles son las 5 preguntas que se comen tu tarde. Y tu tiempo vale más que un copia y pega.
+
+Con Aizenbot le enseñas a tu agente de IA tus precios, horarios, domicilios y catálogo una sola vez, y él responde en tu WhatsApp a cualquier hora. Cuando el caso necesita a una persona, te pasa el chat con el resumen.
+
+Pasa las fotos 👉 y cuéntanos: ¿cuál de las 5 te escriben más?
+
+⚡ Habla con Aizenbot por WhatsApp: wa.me/573126536667
+🌐 Crea tu agente: agente.ia-app.com/r/aizenbot
+▶️ Aprende paso a paso en YouTube: youtube.com/@aizen-bot
+
+#Aizenbot #AgenteAizen #WhatsAppConIA #PreguntasFrecuentes #NegocioQueResponde #EmprenderConIA #AtencionSinPausa
+```
+
+### Miércoles 06-01 · Reel `semana-1/miercoles-reel-1147.mp4` (1080×1920, 14 s, sin música: se le pone un audio de la biblioteca al publicar)
+
+```
+11:47 p. m. 🍕 Tu local ya apagó las luces, pero tu cliente todavía tiene hambre.
+
+Si nadie contesta, ese pedido se va con el que sí respondió.
+
+Tu agente Aizenbot responde con tus precios y tu horario, toma el pedido y pide la dirección. Tú lo encuentras todo listo al día siguiente.
+
+¿A qué hora te llega el último mensaje del día? 🕐
+
+💬 WhatsApp: wa.me/573126536667
+🌐 agente.ia-app.com/r/aizenbot
+▶️ youtube.com/@aizen-bot
+
+#Aizenbot #VentasDeNoche #WhatsAppConIA #PedidosPorWhatsApp #Restaurantes #AgenteAizen
+```
+
+### Viernes 08-01 · Caso práctico `semana-1/viernes-caso-optica.png`
+
+![](semana-1/viernes-caso-optica.png)
+
+```
+Caso práctico 👓 Una óptica, un sábado cualquiera.
+
+El problema: 40 chats pidiendo cita para examen visual y una sola persona en recepción. Mientras atiende a quien está en la tienda, los mensajes esperan… y algunos se van.
+
+Con Aizenbot: el agente pide nombre y horario, ofrece los cupos libres y deja la cita en la agenda. La recepción solo confirma.
+
+¿Tu negocio trabaja con citas? Escríbenos y te mostramos cómo quedaría el tuyo.
+
+💬 WhatsApp: wa.me/573126536667
+🌐 agente.ia-app.com/r/aizenbot
+▶️ youtube.com/@aizen-bot
+
+(Ejemplo ilustrativo)
+
+#Aizenbot #CasoPractico #Opticas #CitasPorWhatsApp #AgendaAutomatica #AgenteAizen
+```
+
+## Antes de publicar
+
+- La línea de WhatsApp AIZEN_BOT de la cuenta Aizen Bot está **desconectada** (Waha FAILED): la llamada a la acción llevaría a un número que no contesta.
+- Falta el logo de Aizenbot: la red de la sesión no deja bajarlo (yt3.ggpht.com y las CDN de Meta están bloqueadas). Por ahora va la marca en texto.
+- Para publicar por la API, Meta necesita las imágenes y el video en una dirección pública.
