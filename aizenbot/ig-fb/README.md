@@ -152,3 +152,15 @@ Con Aizenbot, en el mismo chat: el agente pregunta su objetivo y su horario, age
 
 - La línea de WhatsApp AIZEN_BOT de la cuenta Aizen Bot está **desconectada** (Waha FAILED): la llamada a la acción llevaría a un número que no contesta.
 - Para publicar por la API, Meta necesita las imágenes y el video en una dirección pública.
+
+## Programado
+
+Autorización permanente de Carlos (28-12-2026): publicar y programar todo el contenido de Aizenbot en Facebook e Instagram, siempre que el Orquestador lo haya aprobado.
+
+| Pieza | Red | Hora (Colombia) | Id |
+|---|---|---|---|
+| S1 carrusel 04-01 | FB | 19:30 | 336518269554089_122168313326420995 |
+| S1 caso óptica 08-01 | FB | 19:30 | 122168313350420995 |
+| S2 carrusel 11-01 | FB | 19:30 | 336518269554089_122168315006420995 |
+| S2 caso gimnasio 15-01 | FB | 19:30 | 122168315030420995 |
+| Reels S1/S2 (FB) y todo IG | — | — | Esperan el despliegue de frontend-ia-app #2834 (piezas públicas en /redes-aizenbot/) |
