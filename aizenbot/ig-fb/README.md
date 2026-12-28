@@ -142,6 +142,12 @@ Con Aizenbot, en el mismo chat: el agente pregunta su objetivo y su horario, age
 #Aizenbot #CasoPractico #Gimnasios #ClaseDePrueba #CitasPorWhatsApp #AgenteAizen
 ```
 
+## Música de los reels
+
+- `musica/pista-aizenbot-96bpm.m4a`: pista original de 16 s (96 bpm, acordes Fmaj7–Am7–Dm9–Cmaj7, marimba suave y percusión ligera), compuesta por código con `musica/componer.py`, sin muestras ni grabaciones de terceros.
+- Origen y licencia: obra propia de Grupo Verzay, CC0 (dominio público). Permite uso comercial en redes sin atribución.
+- Se mezcla dentro del video al rehacer los reels con la paleta aprobada.
+
 ## Antes de publicar
 
 - La línea de WhatsApp AIZEN_BOT de la cuenta Aizen Bot está **desconectada** (Waha FAILED): la llamada a la acción llevaría a un número que no contesta.
