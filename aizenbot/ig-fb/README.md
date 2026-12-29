@@ -163,4 +163,13 @@ Autorización permanente de Carlos (28-12-2026): publicar y programar todo el co
 | S1 caso óptica 08-01 | FB | 19:30 | 122168313350420995 |
 | S2 carrusel 11-01 | FB | 19:30 | 336518269554089_122168315006420995 |
 | S2 caso gimnasio 15-01 | FB | 19:30 | 122168315030420995 |
-| Reels S1/S2 (FB) y todo IG | — | — | Esperan el despliegue de frontend-ia-app #2834 (piezas públicas en /redes-aizenbot/) |
+| S1 reel 06-01 | FB | 19:30 | video 1079949167838536 |
+| S2 reel 13-01 | FB | 19:30 | video 1596161448987667 |
+| S1 carrusel 04-01 | IG | 19:00 | aviso programado → `publicar-ig.py s1-carrusel` |
+| S1 reel 06-01 | IG | 19:00 | aviso programado → `publicar-ig.py s1-reel` |
+| S1 caso 08-01 | IG | 19:00 | aviso programado → `publicar-ig.py s1-caso` |
+| S2 carrusel 11-01 | IG | 19:00 | aviso programado → `publicar-ig.py s2-carrusel` |
+| S2 reel 13-01 | IG | 19:00 | aviso programado → `publicar-ig.py s2-reel` |
+| S2 caso 15-01 | IG | 19:00 | aviso programado → `publicar-ig.py s2-caso` |
+
+La API de Instagram no programa: un aviso programado despierta la sesión del puesto a la hora y corre `publicar-ig.py`. Las piezas se sirven desde la App (`https://agente.ia-app.com/redes-aizenbot/`, frontend-ia-app #2834).
